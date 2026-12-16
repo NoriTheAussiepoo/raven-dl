@@ -1,0 +1,4984 @@
+[
+ {
+  "group": "General",
+  "names": [
+   "--xattr-set-filesize"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--dump-user-agent"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--youtube-include-dash-manifest"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--no-youtube-skip-dash-manifest"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--youtube-skip-dash-manifest"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--no-youtube-include-dash-manifest"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--youtube-include-hls-manifest"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--no-youtube-skip-hls-manifest"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--youtube-skip-hls-manifest"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--no-youtube-include-hls-manifest"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--youtube-print-sig-code"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--sponskrub"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--no-sponskrub"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--sponskrub-cut"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--no-sponskrub-cut"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--sponskrub-force"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--no-sponskrub-force"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--prefer-avconv"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--no-prefer-ffmpeg"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--prefer-ffmpeg"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--no-prefer-avconv"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "-C"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--call-home"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--no-call-home"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--include-ads"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--no-include-ads"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--write-annotations"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--no-write-annotations"
+  ],
+  "dest": null,
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--sponskrub-location"
+  ],
+  "dest": "_",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "ARG",
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--sponskrub-args"
+  ],
+  "dest": "_",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "ARG",
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General",
+  "names": [
+   "--cn-verification-proxy"
+  ],
+  "dest": "_",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "ARG",
+  "const": null,
+  "callback": "_deprecated_option_callback",
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "-h",
+   "--help"
+  ],
+  "dest": "print_help",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Print this help text and exit"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--version"
+  ],
+  "dest": null,
+  "action": "version",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Print program version and exit"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "-U",
+   "--update"
+  ],
+  "dest": "update_self",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": "stable",
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Check if updates are available. You installed yt-dlp from a manual build or with a package manager; Use that to update"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--no-update"
+  ],
+  "dest": "update_self",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not check for updates (default)"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--update-to"
+  ],
+  "dest": "update_self",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "[CHANNEL]@[TAG]",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Upgrade/downgrade to a specific version. CHANNEL can be a repository as well. CHANNEL and TAG default to \"stable\" and \"latest\" respectively if omitted; See \"UPDATE\" for details. Supported channels: stable, nightly, master"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "-i",
+   "--ignore-errors"
+  ],
+  "dest": "ignoreerrors",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Ignore download and postprocessing errors. The download will be considered successful even if the postprocessing fails"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--no-abort-on-error"
+  ],
+  "dest": "ignoreerrors",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": "only_download",
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Continue with next video on download errors; e.g. to skip unavailable videos in a playlist (default)"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--abort-on-error",
+   "--no-ignore-errors"
+  ],
+  "dest": "ignoreerrors",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Abort downloading of further videos if an error occurs (Alias: --no-ignore-errors)"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--list-extractors"
+  ],
+  "dest": "list_extractors",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "List all supported extractors and exit"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--extractor-descriptions"
+  ],
+  "dest": "list_extractor_descriptions",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Output descriptions of all supported extractors and exit"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--use-extractors",
+   "--ies"
+  ],
+  "dest": "allowed_extractors",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "NAMES",
+  "const": null,
+  "callback": "_list_from_options_callback",
+  "callback_kwargs": {},
+  "help": "Extractor names to use separated by commas. You can also use regexes, \"all\", \"default\" and \"end\" (end URL matching); e.g. --ies \"holodex.*,end,youtube\". Prefix the name with a \"-\" to exclude it, e.g. --ies default,-generic. Use --list-extractors for a list of extractor names. (Alias: --ies)"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--force-generic-extractor"
+  ],
+  "dest": "force_generic_extractor",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--default-search"
+  ],
+  "dest": "default_search",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "PREFIX",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Use this prefix for unqualified URLs. E.g. \"gvsearch2:python\" downloads two videos from google videos for the search term \"python\". Use the value \"auto\" to let yt-dlp guess (\"auto_warning\" to emit a warning when guessing). \"error\" just throws an error. The default value \"fixup_error\" repairs broken URLs, but emits an error if this is not possible instead of searching"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--ignore-config",
+   "--no-config"
+  ],
+  "dest": "ignoreconfig",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Don't load any more configuration files except those given to --config-locations. For backward compatibility, if this option is found inside the system configuration file, the user configuration is not loaded. (Alias: --no-config)"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--no-config-locations"
+  ],
+  "dest": "config_locations",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not load any custom configuration files (default). When given inside a configuration file, ignore all previous --config-locations defined in the current file"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--config-locations"
+  ],
+  "dest": "config_locations",
+  "action": "append",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "PATH",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Location of the main configuration file; either the path to the config or its containing directory (\"-\" for stdin). Can be used multiple times and inside other configuration files"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--plugin-dirs"
+  ],
+  "dest": "plugin_dirs",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "DIR",
+  "const": null,
+  "callback": "_list_from_options_callback",
+  "callback_kwargs": {
+   "delim": null
+  },
+  "help": "Path to an additional directory to search for plugins. This option can be used multiple times to add multiple directories. Use \"default\" to search the default plugin directories (default)"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--no-plugin-dirs"
+  ],
+  "dest": "plugin_dirs",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": [],
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Clear plugin directories to search, including defaults and those provided by previous --plugin-dirs"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--js-runtimes"
+  ],
+  "dest": "js_runtimes",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "RUNTIME[:PATH]",
+  "const": null,
+  "callback": "_list_from_options_callback",
+  "callback_kwargs": {
+   "delim": null
+  },
+  "help": "Additional JavaScript runtime to enable, with an optional location for the runtime (either the path to the binary or its containing directory). This option can be used multiple times to enable multiple runtimes. Supported runtimes are (in order of priority, from highest to lowest): deno, node, quickjs, bun. Only \"deno\" is enabled by default. The highest priority runtime that is both enabled and available will be used. In order to use a lower priority runtime when \"deno\" is available, --no-js-runtimes needs to be passed before enabling other runtimes"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--no-js-runtimes"
+  ],
+  "dest": "js_runtimes",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": [],
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Clear JavaScript runtimes to enable, including defaults and those provided by previous --js-runtimes"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--remote-components"
+  ],
+  "dest": "remote_components",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "COMPONENT",
+  "const": null,
+  "callback": "_list_from_options_callback",
+  "callback_kwargs": {
+   "delim": null
+  },
+  "help": "Remote components to allow yt-dlp to fetch when required. This option is currently not needed if you are using an official executable or have the requisite version of the yt-dlp-ejs package installed. You can use this option multiple times to allow multiple components. Supported values: ejs:npm (external JavaScript components from npm), ejs:github (external JavaScript components from yt-dlp-ejs GitHub). By default, no remote components are allowed"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--no-remote-components"
+  ],
+  "dest": "remote_components",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": [],
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Disallow fetching of all remote components, including any previously allowed by --remote-components or defaults."
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--flat-playlist"
+  ],
+  "dest": "extract_flat",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": "in_playlist",
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not extract a playlist's URL result entries; some entry metadata may be missing and downloading may be bypassed"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--no-flat-playlist"
+  ],
+  "dest": "extract_flat",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Fully extract the videos of a playlist (default)"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--live-from-start"
+  ],
+  "dest": "live_from_start",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Download livestreams from the start. Currently experimental and only supported for YouTube, Twitch, TVer, mellow-fan, and WhoWatch"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--no-live-from-start"
+  ],
+  "dest": "live_from_start",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Download livestreams from the current time (default)"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--wait-for-video"
+  ],
+  "dest": "wait_for_video",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "MIN[-MAX]",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Wait for scheduled streams to become available. Pass the minimum number of seconds (or range) to wait between retries"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--no-wait-for-video"
+  ],
+  "dest": "wait_for_video",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not wait for scheduled streams (default)"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--mark-watched"
+  ],
+  "dest": "mark_watched",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Mark videos watched (even with --simulate)"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--no-mark-watched"
+  ],
+  "dest": "mark_watched",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not mark videos watched (default)"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--no-colors",
+   "--no-colours"
+  ],
+  "dest": "color",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": {
+   "stdout": "no_color",
+   "stderr": "no_color"
+  },
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--color"
+  ],
+  "dest": "color",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "[STREAM:]POLICY",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "stdout|stderr"
+  },
+  "help": "Whether to emit color codes in output, optionally prefixed by the STREAM (stdout or stderr) to apply the setting to. Can be one of \"always\", \"auto\" (default), \"never\", or \"no_color\" (use non color terminal sequences). Use \"auto-tty\" or \"no_color-tty\" to decide based on terminal support only. Can be used multiple times"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--compat-options"
+  ],
+  "dest": "compat_opts",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "OPTS",
+  "const": null,
+  "callback": "_set_from_options_callback",
+  "callback_kwargs": {},
+  "help": "Options that can help keep compatibility with youtube-dl or youtube-dlc configurations by reverting some of the changes made in yt-dlp. See \"Differences in default behavior\" for details"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "--alias"
+  ],
+  "dest": "_",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 2,
+  "metavar": "ALIASES OPTIONS",
+  "const": null,
+  "callback": "_create_alias",
+  "callback_kwargs": {},
+  "help": "Create aliases for an option string. Unless an alias starts with a dash \"-\", it is prefixed with \"--\". Arguments are parsed according to the Python string formatting mini-language. E.g. --alias get-audio,-X \"-S aext:{0},abr -x --audio-format {0}\" creates options \"--get-audio\" and \"-X\" that takes an argument (ARG0) and expands to \"-S aext:ARG0,abr -x --audio-format ARG0\". All defined aliases are listed in the --help output. Alias options can trigger more aliases; so be careful to avoid defining recursive options. As a safety measure, each alias may be triggered a maximum of 100 times. This option can be used multiple times"
+ },
+ {
+  "group": "General Options",
+  "names": [
+   "-t",
+   "--preset-alias"
+  ],
+  "dest": "_",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "PRESET",
+  "const": null,
+  "callback": "_preset_alias_callback",
+  "callback_kwargs": {},
+  "help": "Applies a predefined set of options. e.g. --preset-alias mp3. The following presets are available: mp3, aac, mp4, mkv, sleep. See the \"Preset Aliases\" section at the end for more info. This option can be used multiple times"
+ },
+ {
+  "group": "Network Options",
+  "names": [
+   "--proxy"
+  ],
+  "dest": "proxy",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "URL",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Use the specified HTTP/HTTPS/SOCKS proxy. To enable SOCKS proxy, specify a proper scheme, e.g. socks5://user:pass@127.0.0.1:1080/. Pass in an empty string (--proxy \"\") for direct connection"
+ },
+ {
+  "group": "Network Options",
+  "names": [
+   "--socket-timeout"
+  ],
+  "dest": "socket_timeout",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "SECONDS",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Time to wait before giving up, in seconds"
+ },
+ {
+  "group": "Network Options",
+  "names": [
+   "--source-address"
+  ],
+  "dest": "source_address",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "IP",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Client-side IP address to bind to"
+ },
+ {
+  "group": "Network Options",
+  "names": [
+   "--impersonate"
+  ],
+  "dest": "impersonate",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "CLIENT[:OS]",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Client to impersonate for requests. E.g. chrome, chrome-110, chrome:windows-10. Pass --impersonate=\"\" to impersonate any client. Note that forcing impersonation for all requests may have a detrimental impact on download speed and stability"
+ },
+ {
+  "group": "Network Options",
+  "names": [
+   "--list-impersonate-targets"
+  ],
+  "dest": "list_impersonate_targets",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "List available clients to impersonate."
+ },
+ {
+  "group": "Network Options",
+  "names": [
+   "-4",
+   "--force-ipv4"
+  ],
+  "dest": "source_address",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": "0.0.0.0",
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Make all connections via IPv4"
+ },
+ {
+  "group": "Network Options",
+  "names": [
+   "-6",
+   "--force-ipv6"
+  ],
+  "dest": "source_address",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": "::",
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Make all connections via IPv6"
+ },
+ {
+  "group": "Network Options",
+  "names": [
+   "--enable-file-urls"
+  ],
+  "dest": "enable_file_urls",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Enable file:// URLs. This is disabled by default for security reasons."
+ },
+ {
+  "group": "Geo-restriction",
+  "names": [
+   "--geo-verification-proxy"
+  ],
+  "dest": "geo_verification_proxy",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "URL",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Use this proxy to verify the IP address for some geo-restricted sites. The default proxy specified by --proxy (or none, if the option is not present) is used for the actual downloading"
+ },
+ {
+  "group": "Geo-restriction",
+  "names": [
+   "--xff"
+  ],
+  "dest": "geo_bypass",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "VALUE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "How to fake X-Forwarded-For HTTP header to try bypassing geographic restriction. One of \"default\" (only when known to be useful), \"never\", an IP block in CIDR notation, or a two-letter ISO 3166-2 country code"
+ },
+ {
+  "group": "Geo-restriction",
+  "names": [
+   "--geo-bypass"
+  ],
+  "dest": "geo_bypass",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": "default",
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Geo-restriction",
+  "names": [
+   "--no-geo-bypass"
+  ],
+  "dest": "geo_bypass",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": "never",
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Geo-restriction",
+  "names": [
+   "--geo-bypass-country"
+  ],
+  "dest": "geo_bypass",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "CODE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Geo-restriction",
+  "names": [
+   "--geo-bypass-ip-block"
+  ],
+  "dest": "geo_bypass",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "IP_BLOCK",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--playlist-start"
+  ],
+  "dest": "playliststart",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "NUMBER",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--playlist-end"
+  ],
+  "dest": "playlistend",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "NUMBER",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "-I",
+   "--playlist-items"
+  ],
+  "dest": "playlist_items",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "ITEM_SPEC",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Comma-separated playlist_index of the items to download. You can specify a range using \"[START]:[STOP][:STEP]\". For backward compatibility, START-STOP is also supported. Use negative indices to count from the right and negative STEP to download in reverse order. E.g. \"-I 1:3,7,-5::2\" used on a playlist of size 15 will download the items at index 1,2,3,7,11,13,15"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--match-title"
+  ],
+  "dest": "matchtitle",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "REGEX",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--reject-title"
+  ],
+  "dest": "rejecttitle",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "REGEX",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--min-filesize"
+  ],
+  "dest": "min_filesize",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "SIZE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Abort download if filesize is smaller than SIZE, e.g. 50k or 44.6M"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--max-filesize"
+  ],
+  "dest": "max_filesize",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "SIZE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Abort download if filesize is larger than SIZE, e.g. 50k or 44.6M"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--date"
+  ],
+  "dest": "date",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "DATE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Download only videos uploaded on this date. The date can be \"YYYYMMDD\" or in the format [now|today|yesterday][-N[day|week|month|year]]. E.g. \"--date today-2weeks\" downloads only videos uploaded on the same day two weeks ago"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--datebefore"
+  ],
+  "dest": "datebefore",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "DATE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Download only videos uploaded on or before this date. The date formats accepted are the same as --date"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--dateafter"
+  ],
+  "dest": "dateafter",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "DATE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Download only videos uploaded on or after this date. The date formats accepted are the same as --date"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--min-views"
+  ],
+  "dest": "min_views",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "COUNT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--max-views"
+  ],
+  "dest": "max_views",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "COUNT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--match-filters"
+  ],
+  "dest": "match_filter",
+  "action": "append",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FILTER",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Generic video filter. Any \"OUTPUT TEMPLATE\" field can be compared with a number or a string using the operators defined in \"Filtering Formats\". You can also simply specify a field to match if the field is present, use \"!field\" to check if the field is not present, and \"&\" to check multiple conditions. Use a \"\\\" to escape \"&\" or quotes if needed. If used multiple times, the filter matches if at least one of the conditions is met. E.g. --match-filters !is_live --match-filters \"like_count>?100 & description~='(?i)\\bcats \\& dogs\\b'\" matches only videos that are not live OR those that have a like count more than 100 (or the like field is not available) and also has a description that contains the phrase \"cats & dogs\" (caseless). Use \"--match-filters -\" to interactively ask whether to download each video"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--no-match-filters"
+  ],
+  "dest": "match_filter",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not use any --match-filters (default)"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--break-match-filters"
+  ],
+  "dest": "breaking_match_filter",
+  "action": "append",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FILTER",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Same as \"--match-filters\" but stops the download process when a video is rejected"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--no-break-match-filters"
+  ],
+  "dest": "breaking_match_filter",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not use any --break-match-filters (default)"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--no-playlist"
+  ],
+  "dest": "noplaylist",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Download only the video, if the URL refers to a video and a playlist"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--yes-playlist"
+  ],
+  "dest": "noplaylist",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Download the playlist, if the URL refers to a video and a playlist"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--age-limit"
+  ],
+  "dest": "age_limit",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "YEARS",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Download only videos suitable for the given age"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--download-archive"
+  ],
+  "dest": "download_archive",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FILE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Download only videos not listed in the archive file. Record the IDs of all downloaded videos in it"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--no-download-archive"
+  ],
+  "dest": "download_archive",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not use archive file (default)"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--max-downloads"
+  ],
+  "dest": "max_downloads",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "NUMBER",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Abort after downloading NUMBER files"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--break-on-existing"
+  ],
+  "dest": "break_on_existing",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Stop the download process when encountering a file that is in the archive supplied with the --download-archive option"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--no-break-on-existing"
+  ],
+  "dest": "break_on_existing",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not stop the download process when encountering a file that is in the archive (default)"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--break-on-reject"
+  ],
+  "dest": "break_on_reject",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--break-per-input"
+  ],
+  "dest": "break_per_url",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Alters --max-downloads, --break-on-existing, --break-match-filters, and autonumber to reset per input URL"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--no-break-per-input"
+  ],
+  "dest": "break_per_url",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "--break-on-existing and similar options terminates the entire download queue"
+ },
+ {
+  "group": "Video Selection",
+  "names": [
+   "--skip-playlist-after-errors"
+  ],
+  "dest": "skip_playlist_after_errors",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "N",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Number of allowed failures until the rest of the playlist is skipped"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "-N",
+   "--concurrent-fragments"
+  ],
+  "dest": "concurrent_fragment_downloads",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "N",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Number of fragments of a dash/hlsnative video that should be downloaded concurrently (default is %default)"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "-r",
+   "--limit-rate",
+   "--rate-limit"
+  ],
+  "dest": "ratelimit",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "RATE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Maximum download rate in bytes per second, e.g. 50K or 4.2M"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--throttled-rate"
+  ],
+  "dest": "throttledratelimit",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "RATE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Minimum download rate in bytes per second below which throttling is assumed and the video data is re-extracted, e.g. 100K"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "-R",
+   "--retries"
+  ],
+  "dest": "retries",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "RETRIES",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Number of retries (default is %default), or \"infinite\""
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--file-access-retries"
+  ],
+  "dest": "file_access_retries",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "RETRIES",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Number of times to retry on file access error (default is %default), or \"infinite\""
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--fragment-retries"
+  ],
+  "dest": "fragment_retries",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "RETRIES",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Number of retries for a fragment (default is %default), or \"infinite\" (DASH, hlsnative and ISM)"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--retry-sleep"
+  ],
+  "dest": "retry_sleep",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "[TYPE:]EXPR",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "http|fragment|file_access|extractor",
+   "default_key": "http"
+  },
+  "help": "Time to sleep between retries in seconds (optionally) prefixed by the type of retry (http (default), fragment, file_access, extractor) to apply the sleep to. EXPR can be a number, linear=START[:END[:STEP=1]] or exp=START[:END[:BASE=2]]. This option can be used multiple times to set the sleep for the different retry types, e.g. --retry-sleep linear=1::2 --retry-sleep fragment:exp=1:20"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--skip-unavailable-fragments",
+   "--no-abort-on-unavailable-fragments"
+  ],
+  "dest": "skip_unavailable_fragments",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Skip unavailable fragments for DASH, hlsnative and ISM downloads (default) (Alias: --no-abort-on-unavailable-fragments)"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--abort-on-unavailable-fragments",
+   "--no-skip-unavailable-fragments"
+  ],
+  "dest": "skip_unavailable_fragments",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Abort download if a fragment is unavailable (Alias: --no-skip-unavailable-fragments)"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--keep-fragments"
+  ],
+  "dest": "keep_fragments",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Keep downloaded fragments on disk after downloading is finished"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--no-keep-fragments"
+  ],
+  "dest": "keep_fragments",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Delete downloaded fragments after downloading is finished (default)"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--buffer-size"
+  ],
+  "dest": "buffersize",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "SIZE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Size of download buffer, e.g. 1024 or 16K (default is %default)"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--resize-buffer"
+  ],
+  "dest": "noresizebuffer",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "The buffer size is automatically resized from an initial value of --buffer-size (default)"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--no-resize-buffer"
+  ],
+  "dest": "noresizebuffer",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not automatically adjust the buffer size"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--http-chunk-size"
+  ],
+  "dest": "http_chunk_size",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "SIZE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Size of a chunk for chunk-based HTTP downloading, e.g. 10485760 or 10M (default is disabled). May be useful for bypassing bandwidth throttling imposed by a webserver (experimental)"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--test"
+  ],
+  "dest": "test",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--playlist-reverse"
+  ],
+  "dest": "playlist_reverse",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--no-playlist-reverse"
+  ],
+  "dest": "playlist_reverse",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--playlist-random"
+  ],
+  "dest": "playlist_random",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Download playlist videos in random order"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--lazy-playlist"
+  ],
+  "dest": "lazy_playlist",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Process entries in the playlist as they are received. This disables n_entries, --playlist-random and --playlist-reverse"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--no-lazy-playlist"
+  ],
+  "dest": "lazy_playlist",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Process videos in the playlist only after the entire playlist is parsed (default)"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--hls-prefer-native"
+  ],
+  "dest": "hls_prefer_native",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--hls-prefer-ffmpeg"
+  ],
+  "dest": "hls_prefer_native",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--hls-use-mpegts"
+  ],
+  "dest": "hls_use_mpegts",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Use the mpegts container for HLS videos; allowing some players to play the video while downloading, and reducing the chance of file corruption if download is interrupted. This is enabled by default for live streams"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--no-hls-use-mpegts"
+  ],
+  "dest": "hls_use_mpegts",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not use the mpegts container for HLS videos. This is default when not downloading live streams"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--download-sections"
+  ],
+  "dest": "download_ranges",
+  "action": "append",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "REGEX",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Download only chapters that match the regular expression. A \"*\" prefix denotes time-range instead of chapter. Negative timestamps are calculated from the end. \"*from-url\" can be used to download between the \"start_time\" and \"end_time\" extracted from the URL. Needs ffmpeg. This option can be used multiple times to download multiple sections, e.g. --download-sections \"*10:15-inf\" --download-sections \"intro\""
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--downloader",
+   "--external-downloader"
+  ],
+  "dest": "external_downloader",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "[PROTO:]NAME",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "http|ftp|m3u8|dash|rtmp",
+   "default_key": "default"
+  },
+  "help": "Name or path of the external downloader to use (optionally) prefixed by the protocols (http, ftp, m3u8, dash, rtmp) to use it for. Currently supports native, aria2c, axel, curl, ffmpeg, httpie, wget. You can use this option multiple times to set different downloaders for different protocols. E.g. --downloader aria2c --downloader \"dash,m3u8:native\" will use aria2c for http/ftp downloads, and the native downloader for dash/m3u8 downloads (Alias: --external-downloader)"
+ },
+ {
+  "group": "Download Options",
+  "names": [
+   "--downloader-args",
+   "--external-downloader-args"
+  ],
+  "dest": "external_downloader_args",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "NAME:ARGS",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "ffmpeg_[io]\\d*|aria2c|axel|curl|ffmpeg|httpie|wget",
+   "default_key": "default"
+  },
+  "help": "Give these arguments to the external downloader. Specify the downloader name and the arguments separated by a colon \":\". For ffmpeg, arguments can be passed to different positions using the same syntax as --postprocessor-args. You can use this option multiple times to give different arguments to different downloaders (Alias: --external-downloader-args)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "-a",
+   "--batch-file"
+  ],
+  "dest": "batchfile",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FILE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "File containing URLs to download (\"-\" for stdin), one URL per line. Lines starting with \"#\", \";\" or \"]\" are considered as comments and ignored"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-batch-file"
+  ],
+  "dest": "batchfile",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not read URLs from batch file (default)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--id"
+  ],
+  "dest": "useid",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "-P",
+   "--paths"
+  ],
+  "dest": "paths",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "[TYPES:]PATH",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "home|temp|chapter|subtitle|thumbnail|description|annotation|infojson|link|pl_video|pl_thumbnail|pl_description|pl_infojson",
+   "default_key": "home"
+  },
+  "help": "The paths where the files should be downloaded. Specify the type of file and the path separated by a colon \":\". All the same TYPES as --output are supported. Additionally, you can also provide \"home\" (default) and \"temp\" paths. All intermediary files are first downloaded to the temp path and then the final files are moved over to the home path after download is finished. This option is ignored if --output is an absolute path"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "-o",
+   "--output"
+  ],
+  "dest": "outtmpl",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "[TYPES:]TEMPLATE",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "chapter|subtitle|thumbnail|description|annotation|infojson|link|pl_video|pl_thumbnail|pl_description|pl_infojson",
+   "default_key": "default"
+  },
+  "help": "Output filename template; see \"OUTPUT TEMPLATE\" for details"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--output-na-placeholder"
+  ],
+  "dest": "outtmpl_na_placeholder",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "TEXT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Placeholder for unavailable fields in --output (default: \"%default\")"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--autonumber-size"
+  ],
+  "dest": "autonumber_size",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "NUMBER",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--autonumber-start"
+  ],
+  "dest": "autonumber_start",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "NUMBER",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--restrict-filenames"
+  ],
+  "dest": "restrictfilenames",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Restrict filenames to only ASCII characters, and avoid \"&\" and spaces in filenames"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-restrict-filenames"
+  ],
+  "dest": "restrictfilenames",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Allow Unicode characters, \"&\" and spaces in filenames (default)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--windows-filenames"
+  ],
+  "dest": "windowsfilenames",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Force filenames to be Windows-compatible"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-windows-filenames"
+  ],
+  "dest": "windowsfilenames",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Sanitize filenames only minimally"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--trim-filenames",
+   "--trim-file-names"
+  ],
+  "dest": "trim_file_name",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "LENGTH",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Limit the filename length (excluding extension) to the specified number of characters"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "-w",
+   "--no-overwrites"
+  ],
+  "dest": "overwrites",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not overwrite any files"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--force-overwrites",
+   "--yes-overwrites"
+  ],
+  "dest": "overwrites",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Overwrite all video and metadata files. This option includes --no-continue"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-force-overwrites"
+  ],
+  "dest": "overwrites",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not overwrite the video, but overwrite related files (default)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "-c",
+   "--continue"
+  ],
+  "dest": "continue_dl",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Resume partially downloaded files/fragments (default)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-continue"
+  ],
+  "dest": "continue_dl",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not resume partially downloaded fragments. If the file is not fragmented, restart download of the entire file"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--part"
+  ],
+  "dest": "nopart",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Use .part files instead of writing directly into output file (default)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-part"
+  ],
+  "dest": "nopart",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not use .part files - write directly into output file"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--mtime"
+  ],
+  "dest": "updatetime",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Use the Last-modified header to set the file modification time"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-mtime"
+  ],
+  "dest": "updatetime",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not use the Last-modified header to set the file modification time (default)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--write-description"
+  ],
+  "dest": "writedescription",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write video description to a .description file"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-write-description"
+  ],
+  "dest": "writedescription",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not write video description (default)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--write-info-json"
+  ],
+  "dest": "writeinfojson",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write video metadata to a .info.json file (this may contain personal information)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-write-info-json"
+  ],
+  "dest": "writeinfojson",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not write video metadata (default)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--write-playlist-metafiles"
+  ],
+  "dest": "allow_playlist_files",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write playlist metadata in addition to the video metadata when using --write-info-json, --write-description etc. (default)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-write-playlist-metafiles"
+  ],
+  "dest": "allow_playlist_files",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not write playlist metadata when using --write-info-json, --write-description etc."
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--clean-info-json",
+   "--clean-infojson"
+  ],
+  "dest": "clean_infojson",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Remove some internal metadata such as filenames from the infojson (default)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-clean-info-json",
+   "--no-clean-infojson"
+  ],
+  "dest": "clean_infojson",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write all fields to the infojson"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--write-comments",
+   "--get-comments"
+  ],
+  "dest": "getcomments",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Retrieve video comments to be placed in the infojson. The comments are fetched even without this option if the extraction is known to be quick (Alias: --get-comments)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-write-comments",
+   "--no-get-comments"
+  ],
+  "dest": "getcomments",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not retrieve video comments unless the extraction is known to be quick (Alias: --no-get-comments)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--load-info-json"
+  ],
+  "dest": "load_info_filename",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FILE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "JSON file containing the video information (created with the \"--write-info-json\" option)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--cookies"
+  ],
+  "dest": "cookiefile",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FILE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Netscape formatted file to read cookies from and dump cookie jar in"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-cookies"
+  ],
+  "dest": "cookiefile",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": "FILE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not read/dump cookies from/to file (default)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--cookies-from-browser"
+  ],
+  "dest": "cookiesfrombrowser",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "BROWSER[+KEYRING][:PROFILE][::CONTAINER]",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "The name of the browser to load cookies from. Currently supported browsers are: brave, chrome, chromium, edge, firefox, opera, safari, vivaldi, whale. Optionally, the KEYRING used for decrypting Chromium cookies on Linux, the name/path of the PROFILE to load cookies from, and the CONTAINER name (if Firefox) (\"none\" for no container) can be given with their respective separators. By default, all containers of the most recently accessed profile are used. Currently supported keyrings are: basictext, gnomekeyring, kwallet, kwallet5, kwallet6"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-cookies-from-browser"
+  ],
+  "dest": "cookiesfrombrowser",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not load cookies from browser (default)"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--cache-dir"
+  ],
+  "dest": "cachedir",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "DIR",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Location in the filesystem where yt-dlp can store some downloaded information (such as client ids and signatures) permanently. By default ${XDG_CACHE_HOME}/yt-dlp"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--no-cache-dir"
+  ],
+  "dest": "cachedir",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Disable filesystem caching"
+ },
+ {
+  "group": "Filesystem Options",
+  "names": [
+   "--rm-cache-dir"
+  ],
+  "dest": "rm_cachedir",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Delete all filesystem cache files"
+ },
+ {
+  "group": "Thumbnail Options",
+  "names": [
+   "--write-thumbnail"
+  ],
+  "dest": "writethumbnail",
+  "action": "callback",
+  "takes_value": false,
+  "nargs": 1,
+  "metavar": null,
+  "const": null,
+  "callback": "<lambda>",
+  "callback_kwargs": {},
+  "help": "Write thumbnail image to disk"
+ },
+ {
+  "group": "Thumbnail Options",
+  "names": [
+   "--no-write-thumbnail"
+  ],
+  "dest": "writethumbnail",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not write thumbnail image to disk (default)"
+ },
+ {
+  "group": "Thumbnail Options",
+  "names": [
+   "--write-all-thumbnails"
+  ],
+  "dest": "writethumbnail",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": "all",
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write all thumbnail image formats to disk"
+ },
+ {
+  "group": "Thumbnail Options",
+  "names": [
+   "--list-thumbnails"
+  ],
+  "dest": "list_thumbnails",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "List available thumbnails of each video. Simulate unless --no-simulate is used"
+ },
+ {
+  "group": "Internet Shortcut Options",
+  "names": [
+   "--write-link"
+  ],
+  "dest": "writelink",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write an internet shortcut file, depending on the current platform (.url, .webloc or .desktop). The URL may be cached by the OS"
+ },
+ {
+  "group": "Internet Shortcut Options",
+  "names": [
+   "--write-url-link"
+  ],
+  "dest": "writeurllink",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write a .url Windows internet shortcut. The OS caches the URL based on the file path"
+ },
+ {
+  "group": "Internet Shortcut Options",
+  "names": [
+   "--write-webloc-link"
+  ],
+  "dest": "writewebloclink",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write a .webloc macOS internet shortcut"
+ },
+ {
+  "group": "Internet Shortcut Options",
+  "names": [
+   "--write-desktop-link"
+  ],
+  "dest": "writedesktoplink",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write a .desktop Linux internet shortcut"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "-q",
+   "--quiet"
+  ],
+  "dest": "quiet",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Activate quiet mode. If used with --verbose, print the log to stderr"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--no-quiet"
+  ],
+  "dest": "quiet",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Deactivate quiet mode. (Default)"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--no-warnings"
+  ],
+  "dest": "no_warnings",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Ignore warnings"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "-s",
+   "--simulate"
+  ],
+  "dest": "simulate",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not download the video and do not write anything to disk"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--no-simulate"
+  ],
+  "dest": "simulate",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Download the video even if printing/listing options are used"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--ignore-no-formats-error"
+  ],
+  "dest": "ignore_no_formats_error",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Ignore \"No video formats\" error. Useful for extracting metadata even if the videos are not actually available for download (experimental)"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--no-ignore-no-formats-error"
+  ],
+  "dest": "ignore_no_formats_error",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Throw error when no downloadable video formats are found (default)"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--skip-download",
+   "--no-download"
+  ],
+  "dest": "skip_download",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not download the video but write all related files (Alias: --no-download)"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "-O",
+   "--print"
+  ],
+  "dest": "forceprint",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "[WHEN:]TEMPLATE",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "pre_process|after_filter|video|before_dl|post_process|after_move|after_video|playlist",
+   "default_key": "video",
+   "multiple_keys": false,
+   "append": true
+  },
+  "help": "Field name or output template to print to screen, optionally prefixed with when to print it, separated by a \":\". Supported values of \"WHEN\" are the same as that of --use-postprocessor (default: video). Implies --quiet. Implies --simulate unless --no-simulate or later stages of WHEN are used. This option can be used multiple times"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--print-to-file"
+  ],
+  "dest": "print_to_file",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 2,
+  "metavar": "[WHEN:]TEMPLATE FILE",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "pre_process|after_filter|video|before_dl|post_process|after_move|after_video|playlist",
+   "default_key": "video",
+   "multiple_keys": false,
+   "append": true
+  },
+  "help": "Append given template to the file. The values of WHEN and TEMPLATE are the same as that of --print. FILE uses the same syntax as the output template. This option can be used multiple times"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "-g",
+   "--get-url"
+  ],
+  "dest": "geturl",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "-e",
+   "--get-title"
+  ],
+  "dest": "gettitle",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--get-id"
+  ],
+  "dest": "getid",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--get-thumbnail"
+  ],
+  "dest": "getthumbnail",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--get-description"
+  ],
+  "dest": "getdescription",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--get-duration"
+  ],
+  "dest": "getduration",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--get-filename"
+  ],
+  "dest": "getfilename",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--get-format"
+  ],
+  "dest": "getformat",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "-j",
+   "--dump-json"
+  ],
+  "dest": "dumpjson",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Quiet, but print JSON information for each video. Simulate unless --no-simulate is used. See \"OUTPUT TEMPLATE\" for a description of available keys"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "-J",
+   "--dump-single-json"
+  ],
+  "dest": "dump_single_json",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Quiet, but print JSON information for each URL or infojson passed. Simulate unless --no-simulate is used. If the URL refers to a playlist, the whole playlist information is dumped in a single line"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--print-json"
+  ],
+  "dest": "print_json",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--force-write-archive",
+   "--force-write-download-archive",
+   "--force-download-archive"
+  ],
+  "dest": "force_write_download_archive",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Force download archive entries to be written as far as no errors occur, even if -s or another simulation option is used (Alias: --force-download-archive)"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--newline"
+  ],
+  "dest": "progress_with_newline",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Output progress bar as new lines"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--no-progress"
+  ],
+  "dest": "noprogress",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not print progress bar"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--progress"
+  ],
+  "dest": "noprogress",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Show progress bar, even if in quiet mode"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--console-title"
+  ],
+  "dest": "consoletitle",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Display progress in console titlebar"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--progress-template"
+  ],
+  "dest": "progress_template",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "[TYPES:]TEMPLATE",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "(download|postprocess)(-title)?",
+   "default_key": "download"
+  },
+  "help": "Template for progress outputs, optionally prefixed with one of \"download:\" (default), \"download-title:\" (the console title), \"postprocess:\",  or \"postprocess-title:\". The video's fields are accessible under the \"info\" key and the progress attributes are accessible under \"progress\" key. E.g. --console-title --progress-template \"download-title:%(info.id)s-%(progress.eta)s\""
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--progress-delta"
+  ],
+  "dest": "progress_delta",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "SECONDS",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Time between progress output (default: 0)"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "-v",
+   "--verbose"
+  ],
+  "dest": "verbose",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Print various debugging information"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--dump-pages"
+  ],
+  "dest": "dump_intermediate_pages",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Print downloaded pages encoded using base64 to debug problems (very verbose)"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--write-pages"
+  ],
+  "dest": "write_pages",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write downloaded intermediary pages to files in the current directory to debug problems"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--load-pages"
+  ],
+  "dest": "load_pages",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Verbosity and Simulation Options",
+  "names": [
+   "--print-traffic"
+  ],
+  "dest": "debug_printtraffic",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Display sent and read HTTP traffic"
+ },
+ {
+  "group": "Workarounds",
+  "names": [
+   "--encoding"
+  ],
+  "dest": "encoding",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "ENCODING",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Force the specified encoding (experimental)"
+ },
+ {
+  "group": "Workarounds",
+  "names": [
+   "--legacy-server-connect"
+  ],
+  "dest": "legacy_server_connect",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Explicitly allow HTTPS connection to servers that do not support RFC 5746 secure renegotiation"
+ },
+ {
+  "group": "Workarounds",
+  "names": [
+   "--no-check-certificates"
+  ],
+  "dest": "no_check_certificate",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Suppress HTTPS certificate validation"
+ },
+ {
+  "group": "Workarounds",
+  "names": [
+   "--prefer-insecure",
+   "--prefer-unsecure"
+  ],
+  "dest": "prefer_insecure",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Use an unencrypted connection to retrieve information about the video"
+ },
+ {
+  "group": "Workarounds",
+  "names": [
+   "--user-agent"
+  ],
+  "dest": "user_agent",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "UA",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Workarounds",
+  "names": [
+   "--referer"
+  ],
+  "dest": "referer",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "URL",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Workarounds",
+  "names": [
+   "--add-headers"
+  ],
+  "dest": "headers",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FIELD:VALUE",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "multiple_keys": false
+  },
+  "help": "Specify a custom HTTP header and its value, separated by a colon \":\". You can use this option multiple times"
+ },
+ {
+  "group": "Workarounds",
+  "names": [
+   "--bidi-workaround"
+  ],
+  "dest": "bidi_workaround",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Work around terminals that lack bidirectional text support. Requires bidiv or fribidi executable in PATH"
+ },
+ {
+  "group": "Workarounds",
+  "names": [
+   "--sleep-requests"
+  ],
+  "dest": "sleep_interval_requests",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "SECONDS",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Number of seconds to sleep between requests during data extraction"
+ },
+ {
+  "group": "Workarounds",
+  "names": [
+   "--sleep-interval",
+   "--min-sleep-interval"
+  ],
+  "dest": "sleep_interval",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "SECONDS",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Number of seconds to sleep before each download. This is the minimum time to sleep when used along with --max-sleep-interval (Alias: --min-sleep-interval)"
+ },
+ {
+  "group": "Workarounds",
+  "names": [
+   "--max-sleep-interval"
+  ],
+  "dest": "max_sleep_interval",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "SECONDS",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Maximum number of seconds to sleep. Can only be used along with --min-sleep-interval"
+ },
+ {
+  "group": "Workarounds",
+  "names": [
+   "--sleep-subtitles"
+  ],
+  "dest": "sleep_interval_subtitles",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "SECONDS",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Number of seconds to sleep before each subtitle download"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "-f",
+   "--format"
+  ],
+  "dest": "format",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FORMAT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Video format code, see \"FORMAT SELECTION\" for more details"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "-S",
+   "--format-sort"
+  ],
+  "dest": "format_sort",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "SORTORDER",
+  "const": null,
+  "callback": "_list_from_options_callback",
+  "callback_kwargs": {
+   "append": -1
+  },
+  "help": "Sort the formats by the fields given, see \"Sorting Formats\" for more details"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--format-sort-reset"
+  ],
+  "dest": "format_sort",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": [],
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Disregard previous user specified sort order and reset to the default"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--format-sort-force",
+   "--S-force"
+  ],
+  "dest": "format_sort_force",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": "FORMAT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Force user specified sort order to have precedence over all fields, see \"Sorting Formats\" for more details (Alias: --S-force)"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--no-format-sort-force"
+  ],
+  "dest": "format_sort_force",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": "FORMAT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Some fields have precedence over the user specified sort order (default)"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--video-multistreams"
+  ],
+  "dest": "allow_multiple_video_streams",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Allow multiple video streams to be merged into a single file"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--no-video-multistreams"
+  ],
+  "dest": "allow_multiple_video_streams",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Only one video stream is downloaded for each output file (default)"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--audio-multistreams"
+  ],
+  "dest": "allow_multiple_audio_streams",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Allow multiple audio streams to be merged into a single file"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--no-audio-multistreams"
+  ],
+  "dest": "allow_multiple_audio_streams",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Only one audio stream is downloaded for each output file (default)"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--all-formats"
+  ],
+  "dest": "format",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": "all",
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--prefer-free-formats"
+  ],
+  "dest": "prefer_free_formats",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Prefer video formats with free containers over non-free ones of the same quality. Use with \"-S ext\" to strictly prefer free containers irrespective of quality"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--no-prefer-free-formats"
+  ],
+  "dest": "prefer_free_formats",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Don't give any special preference to free containers (default)"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--check-formats"
+  ],
+  "dest": "check_formats",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": "selected",
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Make sure formats are selected only from those that are actually downloadable"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--check-all-formats"
+  ],
+  "dest": "check_formats",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Check all formats for whether they are actually downloadable"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--no-check-formats"
+  ],
+  "dest": "check_formats",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not check that the formats are actually downloadable"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "-F",
+   "--list-formats"
+  ],
+  "dest": "listformats",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "List available formats of each video. Simulate unless --no-simulate is used"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--list-formats-as-table"
+  ],
+  "dest": "listformats_table",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--list-formats-old",
+   "--no-list-formats-as-table"
+  ],
+  "dest": "listformats_table",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--merge-output-format"
+  ],
+  "dest": "merge_output_format",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FORMAT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Containers that may be used when merging formats, separated by \"/\", e.g. \"mp4/mkv\". Ignored if no merge is required. (currently supported: avi, flv, mkv, mov, mp4, webm)"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--allow-unplayable-formats"
+  ],
+  "dest": "allow_unplayable_formats",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Video Format Options",
+  "names": [
+   "--no-allow-unplayable-formats"
+  ],
+  "dest": "allow_unplayable_formats",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Subtitle Options",
+  "names": [
+   "--write-subs",
+   "--write-srt"
+  ],
+  "dest": "writesubtitles",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write subtitle file"
+ },
+ {
+  "group": "Subtitle Options",
+  "names": [
+   "--no-write-subs",
+   "--no-write-srt"
+  ],
+  "dest": "writesubtitles",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not write subtitle file (default)"
+ },
+ {
+  "group": "Subtitle Options",
+  "names": [
+   "--write-auto-subs",
+   "--write-automatic-subs"
+  ],
+  "dest": "writeautomaticsub",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write automatically generated subtitle file (Alias: --write-automatic-subs)"
+ },
+ {
+  "group": "Subtitle Options",
+  "names": [
+   "--no-write-auto-subs",
+   "--no-write-automatic-subs"
+  ],
+  "dest": "writeautomaticsub",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not write auto-generated subtitles (default) (Alias: --no-write-automatic-subs)"
+ },
+ {
+  "group": "Subtitle Options",
+  "names": [
+   "--all-subs"
+  ],
+  "dest": "allsubtitles",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Subtitle Options",
+  "names": [
+   "--list-subs"
+  ],
+  "dest": "listsubtitles",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "List available subtitles of each video. Simulate unless --no-simulate is used"
+ },
+ {
+  "group": "Subtitle Options",
+  "names": [
+   "--sub-format"
+  ],
+  "dest": "subtitlesformat",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FORMAT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Subtitle format; accepts formats preference separated by \"/\", e.g. \"srt\" or \"ass/srt/best\""
+ },
+ {
+  "group": "Subtitle Options",
+  "names": [
+   "--sub-langs",
+   "--srt-langs"
+  ],
+  "dest": "subtitleslangs",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "LANGS",
+  "const": null,
+  "callback": "_list_from_options_callback",
+  "callback_kwargs": {},
+  "help": "Languages of the subtitles to download (can be regex) or \"all\" separated by commas, e.g. --sub-langs \"en.*,ja\" (where \"en.*\" is a regex pattern that matches \"en\" followed by 0 or more of any character). You can prefix the language code with a \"-\" to exclude it from the requested languages, e.g. --sub-langs all,-live_chat. Use --list-subs for a list of available language tags"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "-u",
+   "--username"
+  ],
+  "dest": "username",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "USERNAME",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Login with this account ID"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "-p",
+   "--password"
+  ],
+  "dest": "password",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "PASSWORD",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Account password. If this option is left out, yt-dlp will ask interactively"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "-2",
+   "--twofactor"
+  ],
+  "dest": "twofactor",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "TWOFACTOR",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Two-factor authentication code"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "-n",
+   "--netrc"
+  ],
+  "dest": "usenetrc",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Use .netrc authentication data"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "--netrc-location"
+  ],
+  "dest": "netrc_location",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "PATH",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Location of .netrc authentication data; either the path or its containing directory. Defaults to ~/.netrc"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "--netrc-cmd"
+  ],
+  "dest": "netrc_cmd",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "NETRC_CMD",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Command to execute to get the credentials for an extractor."
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "--video-password"
+  ],
+  "dest": "videopassword",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "PASSWORD",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Video-specific password"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "--ap-mso"
+  ],
+  "dest": "ap_mso",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "MSO",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Adobe Pass multiple-system operator (TV provider) identifier, use --ap-list-mso for a list of available MSOs"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "--ap-username"
+  ],
+  "dest": "ap_username",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "USERNAME",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Multiple-system operator account login"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "--ap-password"
+  ],
+  "dest": "ap_password",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "PASSWORD",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Multiple-system operator account password. If this option is left out, yt-dlp will ask interactively"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "--ap-list-mso"
+  ],
+  "dest": "ap_list_mso",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "List all supported multiple-system operators"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "--client-certificate"
+  ],
+  "dest": "client_certificate",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "CERTFILE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Path to client certificate file in PEM format. May include the private key"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "--client-certificate-key"
+  ],
+  "dest": "client_certificate_key",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "KEYFILE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Path to private key file for client certificate"
+ },
+ {
+  "group": "Authentication Options",
+  "names": [
+   "--client-certificate-password"
+  ],
+  "dest": "client_certificate_password",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "PASSWORD",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Password for client certificate private key, if encrypted. If not provided, and the key is encrypted, yt-dlp will ask interactively"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "-x",
+   "--extract-audio"
+  ],
+  "dest": "extractaudio",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Convert video files to audio-only files (requires ffmpeg and ffprobe)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--audio-format"
+  ],
+  "dest": "audioformat",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FORMAT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Format to convert the audio to when -x is used. (currently supported: best (default), aac, alac, flac, m4a, mp3, opus, vorbis, wav). You can specify multiple rules using similar syntax as --remux-video"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--audio-quality"
+  ],
+  "dest": "audioquality",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "QUALITY",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Specify ffmpeg audio quality to use when converting the audio with -x. Insert a value between 0 (best) and 10 (worst) for VBR or a specific bitrate like 128K (default %default)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--remux-video"
+  ],
+  "dest": "remuxvideo",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FORMAT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Remux the video into another container if necessary (currently supported: avi, flv, gif, mkv, mov, mp4, webm, aac, aiff, alac, flac, m4a, mka, mp3, ogg, opus, vorbis, wav). If the target container does not support the video/audio codec, remuxing will fail. You can specify multiple rules; e.g. \"aac>m4a/mov>mp4/mkv\" will remux aac to m4a, mov to mp4 and anything else to mkv"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--recode-video"
+  ],
+  "dest": "recodevideo",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FORMAT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Re-encode the video into another format if necessary. The syntax and supported formats are the same as --remux-video"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--postprocessor-args",
+   "--ppa"
+  ],
+  "dest": "postprocessor_args",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "NAME:ARGS",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "\\w+(?:\\+\\w+)?",
+   "default_key": "default-compat",
+   "multiple_keys": false
+  },
+  "help": "Give these arguments to the postprocessors. Specify the postprocessor/executable name and the arguments separated by a colon \":\" to give the argument to the specified postprocessor/executable. Supported PP are: Merger, ModifyChapters, SplitChapters, ExtractAudio, VideoRemuxer, VideoConvertor, Metadata, EmbedSubtitle, EmbedThumbnail, SubtitlesConvertor, ThumbnailsConvertor, FixupStretched, FixupM4a, FixupM3u8, FixupTimestamp and FixupDuration. The supported executables are: AtomicParsley, FFmpeg and FFprobe. You can also specify \"PP+EXE:ARGS\" to give the arguments to the specified executable only when being used by the specified postprocessor. Additionally, for ffmpeg/ffprobe, \"_i\"/\"_o\" can be appended to the prefix optionally followed by a number to pass the argument before the specified input/output file, e.g. --ppa \"Merger+ffmpeg_i1:-v quiet\". You can use this option multiple times to give different arguments to different postprocessors. (Alias: --ppa)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "-k",
+   "--keep-video"
+  ],
+  "dest": "keepvideo",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Keep the intermediate video file on disk after post-processing"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--no-keep-video"
+  ],
+  "dest": "keepvideo",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Delete the intermediate video file after post-processing (default)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--post-overwrites"
+  ],
+  "dest": "nopostoverwrites",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Overwrite post-processed files (default)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--no-post-overwrites"
+  ],
+  "dest": "nopostoverwrites",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not overwrite post-processed files"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--embed-subs"
+  ],
+  "dest": "embedsubtitles",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Embed subtitles in the video (only for mp4, webm and mkv videos)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--no-embed-subs"
+  ],
+  "dest": "embedsubtitles",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not embed subtitles (default)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--embed-thumbnail"
+  ],
+  "dest": "embedthumbnail",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Embed thumbnail in the video as cover art"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--no-embed-thumbnail"
+  ],
+  "dest": "embedthumbnail",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not embed thumbnail (default)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--embed-metadata",
+   "--add-metadata"
+  ],
+  "dest": "addmetadata",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Embed metadata to the video file. Also embeds chapters/infojson if present unless --no-embed-chapters/--no-embed-info-json are used (Alias: --add-metadata)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--no-embed-metadata",
+   "--no-add-metadata"
+  ],
+  "dest": "addmetadata",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not add metadata to file (default) (Alias: --no-add-metadata)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--embed-chapters",
+   "--add-chapters"
+  ],
+  "dest": "addchapters",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Add chapter markers to the video file (Alias: --add-chapters)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--no-embed-chapters",
+   "--no-add-chapters"
+  ],
+  "dest": "addchapters",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not add chapter markers (default) (Alias: --no-add-chapters)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--embed-info-json"
+  ],
+  "dest": "embed_infojson",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Embed the infojson as an attachment to mkv/mka video files"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--no-embed-info-json"
+  ],
+  "dest": "embed_infojson",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not embed the infojson as an attachment to the video file"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--metadata-from-title"
+  ],
+  "dest": "metafromtitle",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FORMAT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--parse-metadata"
+  ],
+  "dest": "parse_metadata",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "[WHEN:]FROM:TO",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "pre_process|after_filter|video|before_dl|post_process|after_move|after_video|playlist",
+   "default_key": "pre_process",
+   "multiple_keys": false,
+   "append": true
+  },
+  "help": "Parse additional metadata like title/artist from other fields; see \"MODIFYING METADATA\" for details. Supported values of \"WHEN\" are the same as that of --use-postprocessor (default: pre_process)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--replace-in-metadata"
+  ],
+  "dest": "parse_metadata",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 3,
+  "metavar": "[WHEN:]FIELDS REGEX REPLACE",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "pre_process|after_filter|video|before_dl|post_process|after_move|after_video|playlist",
+   "default_key": "pre_process",
+   "multiple_keys": false,
+   "append": true
+  },
+  "help": "Replace text in a metadata field using the given regex. This option can be used multiple times. Supported values of \"WHEN\" are the same as that of --use-postprocessor (default: pre_process)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--xattrs",
+   "--xattr"
+  ],
+  "dest": "xattrs",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Write metadata to the video file's xattrs (using Dublin Core and XDG standards)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--concat-playlist"
+  ],
+  "dest": "concat_playlist",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "POLICY",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Concatenate videos in a playlist. One of \"never\", \"always\", or \"multi_video\" (default; only when the videos form a single show). All the video files must have the same codecs and number of streams to be concatenable. The \"pl_video:\" prefix can be used with \"--paths\" and \"--output\" to set the output filename for the concatenated files. See \"OUTPUT TEMPLATE\" for details"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--fixup"
+  ],
+  "dest": "fixup",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "POLICY",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Automatically correct known faults of the file. One of never (do nothing), warn (only emit a warning), detect_or_warn (the default; fix the file if we can, warn otherwise), force (try fixing even if the file already exists)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--ffmpeg-location"
+  ],
+  "dest": "ffmpeg_location",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "PATH",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Location of the ffmpeg binary; either the path to the binary or its containing directory"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--exec"
+  ],
+  "dest": "exec_cmd",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "[WHEN:]CMD",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "allowed_keys": "pre_process|after_filter|video|before_dl|post_process|after_move|after_video|playlist",
+   "default_key": "after_move",
+   "multiple_keys": false,
+   "append": true
+  },
+  "help": "Execute a command, optionally prefixed with when to execute it, separated by a \":\". Supported values of \"WHEN\" are the same as that of --use-postprocessor (default: after_move). The same syntax as the output template can be used to pass any field as arguments to the command; however, for security reasons the only allowed conversions are: \"i\"/\"d\" (signed integer decimal), \"f\" (floating-point decimal) and \"q\" (shell-quoted). If no fields are passed, %(filepath,_filename|)q is appended to the end of the command. This option can be used multiple times"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--no-exec"
+  ],
+  "dest": "exec_cmd",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": {},
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Remove any previously defined --exec"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--exec-before-download"
+  ],
+  "dest": "exec_before_dl_cmd",
+  "action": "append",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "CMD",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--no-exec-before-download"
+  ],
+  "dest": "exec_before_dl_cmd",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SUPPRESSHELP"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--convert-subs",
+   "--convert-sub",
+   "--convert-subtitles"
+  ],
+  "dest": "convertsubtitles",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FORMAT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Convert the subtitles to another format (currently supported: ass, lrc, srt, vtt). Use \"--convert-subs none\" to disable conversion (default) (Alias: --convert-subtitles)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--convert-thumbnails"
+  ],
+  "dest": "convertthumbnails",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "FORMAT",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Convert the thumbnails to another format (currently supported: jpg, png, webp). You can specify multiple rules using similar syntax as \"--remux-video\". Use \"--convert-thumbnails none\" to disable conversion (default)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--split-chapters",
+   "--split-tracks"
+  ],
+  "dest": "split_chapters",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Split video into multiple files based on internal chapters. The \"chapter:\" prefix can be used with \"--paths\" and \"--output\" to set the output filename for the split files. See \"OUTPUT TEMPLATE\" for details"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--no-split-chapters",
+   "--no-split-tracks"
+  ],
+  "dest": "split_chapters",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not split video based on chapters (default)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--remove-chapters"
+  ],
+  "dest": "remove_chapters",
+  "action": "append",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "REGEX",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Remove chapters whose title matches the given regular expression. The syntax is the same as --download-sections. This option can be used multiple times"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--no-remove-chapters"
+  ],
+  "dest": "remove_chapters",
+  "action": "store_const",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not remove any chapters from the file (default)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--force-keyframes-at-cuts"
+  ],
+  "dest": "force_keyframes_at_cuts",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Force keyframes at cuts when downloading/splitting/removing sections. This is slow due to needing a re-encode, but the resulting video may have fewer artifacts around the cuts"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--no-force-keyframes-at-cuts"
+  ],
+  "dest": "force_keyframes_at_cuts",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not force keyframes around the chapters when cutting/splitting (default)"
+ },
+ {
+  "group": "Post-Processing Options",
+  "names": [
+   "--use-postprocessor"
+  ],
+  "dest": "add_postprocessors",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "NAME[:ARGS]",
+  "const": null,
+  "callback": "_list_from_options_callback",
+  "callback_kwargs": {
+   "delim": null
+  },
+  "help": "The (case-sensitive) name of plugin postprocessors to be enabled, and (optionally) arguments to be passed to it, separated by a colon \":\". ARGS are a semicolon \";\" delimited list of NAME=VALUE. The \"when\" argument determines when the postprocessor is invoked. It can be one of \"pre_process\" (after video extraction), \"after_filter\" (after video passes filter), \"video\" (after --format; before --print/--output), \"before_dl\" (before each video download), \"post_process\" (after each video download; default), \"after_move\" (after moving the video file to its final location), \"after_video\" (after downloading and processing all formats of a video), or \"playlist\" (at end of playlist). This option can be used multiple times to add different postprocessors"
+ },
+ {
+  "group": "SponsorBlock Options",
+  "names": [
+   "--sponsorblock-mark"
+  ],
+  "dest": "sponsorblock_mark",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "CATS",
+  "const": null,
+  "callback": "_set_from_options_callback",
+  "callback_kwargs": {},
+  "help": "SponsorBlock categories to create chapters for, separated by commas. Available categories are sponsor, intro, outro, selfpromo, preview, filler, interaction, music_offtopic, hook, poi_highlight, chapter, all and default (=all). You can prefix the category with a \"-\" to exclude it. See [1] for descriptions of the categories. E.g. --sponsorblock-mark all,-preview [1] https://wiki.sponsor.ajay.app/w/Segment_Categories"
+ },
+ {
+  "group": "SponsorBlock Options",
+  "names": [
+   "--sponsorblock-remove"
+  ],
+  "dest": "sponsorblock_remove",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "CATS",
+  "const": null,
+  "callback": "_set_from_options_callback",
+  "callback_kwargs": {},
+  "help": "SponsorBlock categories to be removed from the video file, separated by commas. If a category is present in both mark and remove, remove takes precedence. The syntax and available categories are the same as for --sponsorblock-mark except that \"default\" refers to \"all,-filler\" and poi_highlight, chapter are not available"
+ },
+ {
+  "group": "SponsorBlock Options",
+  "names": [
+   "--sponsorblock-chapter-title"
+  ],
+  "dest": "sponsorblock_chapter_title",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "TEMPLATE",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "An output template for the title of the SponsorBlock chapters created by --sponsorblock-mark. The only available fields are start_time, end_time, category, categories, name, category_names. Defaults to \"%default\""
+ },
+ {
+  "group": "SponsorBlock Options",
+  "names": [
+   "--no-sponsorblock"
+  ],
+  "dest": "no_sponsorblock",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Disable both --sponsorblock-mark and --sponsorblock-remove"
+ },
+ {
+  "group": "SponsorBlock Options",
+  "names": [
+   "--sponsorblock-api"
+  ],
+  "dest": "sponsorblock_api",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "URL",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "SponsorBlock API location, defaults to %default"
+ },
+ {
+  "group": "Extractor Options",
+  "names": [
+   "--extractor-retries"
+  ],
+  "dest": "extractor_retries",
+  "action": "store",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "RETRIES",
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Number of retries for known extractor errors (default is %default), or \"infinite\""
+ },
+ {
+  "group": "Extractor Options",
+  "names": [
+   "--allow-dynamic-mpd",
+   "--no-ignore-dynamic-mpd"
+  ],
+  "dest": "dynamic_mpd",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Process dynamic DASH manifests (default) (Alias: --no-ignore-dynamic-mpd)"
+ },
+ {
+  "group": "Extractor Options",
+  "names": [
+   "--ignore-dynamic-mpd",
+   "--no-allow-dynamic-mpd"
+  ],
+  "dest": "dynamic_mpd",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not process dynamic DASH manifests (Alias: --no-allow-dynamic-mpd)"
+ },
+ {
+  "group": "Extractor Options",
+  "names": [
+   "--hls-split-discontinuity"
+  ],
+  "dest": "hls_split_discontinuity",
+  "action": "store_true",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Split HLS playlists to different formats at discontinuities such as ad breaks"
+ },
+ {
+  "group": "Extractor Options",
+  "names": [
+   "--no-hls-split-discontinuity"
+  ],
+  "dest": "hls_split_discontinuity",
+  "action": "store_false",
+  "takes_value": false,
+  "nargs": null,
+  "metavar": null,
+  "const": null,
+  "callback": null,
+  "callback_kwargs": {},
+  "help": "Do not split HLS playlists into different formats at discontinuities such as ad breaks (default)"
+ },
+ {
+  "group": "Extractor Options",
+  "names": [
+   "--extractor-args"
+  ],
+  "dest": "extractor_args",
+  "action": "callback",
+  "takes_value": true,
+  "nargs": 1,
+  "metavar": "IE_KEY:ARGS",
+  "const": null,
+  "callback": "_dict_from_options_callback",
+  "callback_kwargs": {
+   "multiple_keys": false
+  },
+  "help": "Pass ARGS arguments to the IE_KEY extractor. See \"EXTRACTOR ARGUMENTS\" for details. You can use this option multiple times to give arguments for different extractors"
+ }
+]

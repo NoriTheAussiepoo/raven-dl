@@ -13,7 +13,6 @@ categories = ["multimedia::video", "command-line-utilities"]
 default = ["quickjs"]
 # Built-in JavaScript engine for solving YouTube's player challenges.
 quickjs = ["dep:rquickjs"]
-rquickjs = ["dep:rquickjs"]
 
 [dependencies]
 base64 = "0.23.1"
@@ -21,6 +20,7 @@ cookie_store = "0.22.0"
 dirs = "7.0.0"
 futures-util = "0.3.34"
 hex = "0.4.3"
+quick-xml = "0.42"
 regex = "1.13.2"
 reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "json", "stream", "gzip", "brotli", "deflate", "zstd", "cookies", "http2", "charset", "query", "form", "socks", "system-proxy"] }
 reqwest_cookie_store = "0.10.0"
@@ -28,8 +28,8 @@ rquickjs = { version = "0.11.0", optional = true }
 serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
 sha1 = "0.11.0"
+sha2 = "0.11.0"
 sha3 = "0.12.0"
-tempfile = "3.27.0"
 thiserror = "2.0.21"
 tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "fs", "io-util", "process", "time", "sync"] }
 tracing = "0.1.45"
