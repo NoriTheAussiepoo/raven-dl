@@ -8,14 +8,18 @@ description.workspace = true
 keywords = ["youtube", "tiktok", "instagram", "downloader", "cli"]
 categories = ["multimedia::video", "command-line-utilities"]
 
+[lib]
+name = "raven_cli"
+path = "src/lib.rs"
+
 # The same program is installed under two names.
 [[bin]]
 name = "raven"
-path = "src/main.rs"
+path = "src/bin/raven.rs"
 
 [[bin]]
 name = "raven-dl"
-path = "src/main.rs"
+path = "src/bin/raven-dl.rs"
 
 [features]
 default = ["quickjs"]
@@ -27,4 +31,5 @@ clap = { version = "4.6.10", features = ["derive", "env", "wrap_help"] }
 raven-dl = { path = "../raven-dl", default-features = false }
 serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
+regex = "1.13.2"
 tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "signal"] }

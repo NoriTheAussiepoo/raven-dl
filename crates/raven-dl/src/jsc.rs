@@ -208,10 +208,30 @@ pub struct ChallengeRequest {
 /// Solutions per request (`Err` holds the solver's error message).
 pub type Solutions = Vec<std::result::Result<HashMap<String, String>, String>>;
 
-fn build_input(player: &str, requests: &[ChallengeRequest]) -> Value {
+/// The player code handed to the solver.
+#[derive(Debug, Clone, Copy)]
+pub enum Player<'a> {
+    /// The player JS as downloaded; the solver also returns its preprocessed form.
+    Raw(&'a str),
+    /// Output of an earlier run (`preprocessed_player`), which skips the slow parsing step.
+    Preprocessed(&'a str),
+}
+
+/// What [`solve`] returns.
+#[derive(Debug, Default)]
+pub struct Solved {
+    pub solutions: Solutions,
+    /// The preprocessed player, when the input was [`Player::Raw`]; worth caching.
+    pub preprocessed: Option<String>,
+}
+
+fn build_input(player: Player<'_>, requests: &[ChallengeRequest]) -> Value {
     let reqs: Vec<Value> =
         requests.iter().map(|r| json!({"type": r.kind.as_str(), "challenges": r.challenges})).collect();
-    json!({"type": "player", "player": player, "requests": reqs, "output_preprocessed": false})
+    match player {
+        Player::Raw(p) => json!({"type": "player", "player": p, "requests": reqs, "output_preprocessed": true}),
+        Player::Preprocessed(p) => json!({"type": "preprocessed", "preprocessed_player": p, "requests": reqs}),
+    }
 }
 
 fn script_prelude() -> String {
@@ -225,7 +245,7 @@ fn script_prelude() -> String {
 }
 
 /// Solve challenges for one player JS file.
-pub async fn solve(rt: &JsRuntime, player: &str, requests: &[ChallengeRequest]) -> Result<Solutions> {
+pub async fn solve(rt: &JsRuntime, player: Player<'_>, requests: &[ChallengeRequest]) -> Result<Solved> {
     verify_scripts()?;
     let input = build_input(player, requests);
     let output: Value = match rt.kind {
@@ -252,7 +272,8 @@ pub async fn solve(rt: &JsRuntime, player: &str, requests: &[ChallengeRequest]) 
     if responses.len() != requests.len() {
         return Err(Error::JsChallenge("challenge solver returned the wrong number of responses".into()));
     }
-    Ok(responses
+    let preprocessed = output["preprocessed_player"].as_str().map(str::to_owned);
+    let solutions = responses
         .into_iter()
         .map(|r| {
             if r["type"] == "error" {
@@ -264,7 +285,8 @@ pub async fn solve(rt: &JsRuntime, player: &str, requests: &[ChallengeRequest]) 
                     .unwrap_or_default())
             }
         })
-        .collect())
+        .collect();
+    Ok(Solved { solutions, preprocessed })
 }
 
 async fn run_external(rt: &JsRuntime, script: &str) -> Result<String> {

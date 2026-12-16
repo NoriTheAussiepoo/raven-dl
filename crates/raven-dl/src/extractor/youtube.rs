@@ -733,7 +733,16 @@ impl<'a> Yt<'a> {
             return;
         }
         let Some(rt) = self.ctx.js_runtime().await.cloned() else { return };
-        let Some(code) = self.load_player(player_url).await else { return };
+        // The preprocessed player skips the slow parse step (minutes with QuickJS).
+        let pre_key = format!("{key}-ejs{}", crate::jsc::EJS_VERSION);
+        let cached_pre = self.ctx.cache.load("youtube-jsc", &pre_key).and_then(|v| v.as_str().map(str::to_owned));
+        let code = match &cached_pre {
+            Some(_) => None,
+            None => match self.load_player(player_url).await {
+                Some(c) => Some(c),
+                None => return,
+            },
+        };
         let mut requests = Vec::new();
         if !n_needed.is_empty() {
             requests.push(ChallengeRequest { kind: ChallengeType::N, challenges: n_needed.clone() });
@@ -744,12 +753,31 @@ impl<'a> Yt<'a> {
                 sig_needed.iter().map(|len| (0..*len as u32).filter_map(char::from_u32).collect()).collect();
             requests.push(ChallengeRequest { kind: ChallengeType::Sig, challenges });
         }
-        self.info(&format!("Solving JS challenges using {}", rt.kind.name()));
+        let slow_note = if rt.kind == crate::jsc::RuntimeKind::BuiltinQuickJs && cached_pre.is_none() {
+            " (the first run for each player version is slow, often several minutes; install deno or node to speed it up)"
+        } else {
+            ""
+        };
+        self.info(&format!("Solving JS challenges using {}{slow_note}", rt.kind.name()));
         let started = std::time::Instant::now();
-        match crate::jsc::solve(&rt, &code, &requests).await {
-            Ok(solutions) => {
+        let mut result = match (&cached_pre, &code) {
+            (Some(pre), _) => crate::jsc::solve(&rt, crate::jsc::Player::Preprocessed(pre), &requests).await,
+            (None, Some(c)) => crate::jsc::solve(&rt, crate::jsc::Player::Raw(c), &requests).await,
+            (None, None) => return,
+        };
+        if result.is_err() && cached_pre.is_some() {
+            self.ctx.debug("[jsc] cached preprocessed player failed; solving with the full player");
+            if let Some(c) = self.load_player(player_url).await {
+                result = crate::jsc::solve(&rt, crate::jsc::Player::Raw(&c), &requests).await;
+            }
+        }
+        match result {
+            Ok(solved) => {
                 self.ctx.debug(&format!("[jsc] solved in {:.2}s", started.elapsed().as_secs_f64()));
-                for (req, sol) in requests.iter().zip(solutions) {
+                if let Some(pre) = &solved.preprocessed {
+                    self.ctx.cache.store("youtube-jsc", &pre_key, &Value::String(pre.clone()));
+                }
+                for (req, sol) in requests.iter().zip(solved.solutions) {
                     let map = match sol {
                         Ok(m) => m,
                         Err(e) => {

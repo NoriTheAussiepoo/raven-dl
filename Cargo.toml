@@ -8,3 +8,7 @@ edition = "2024"
 rust-version = "1.85"
 license = "Apache-2.0"
 description = "A collector of shiny things from many places: download audio and video from YouTube, TikTok and Instagram"
+
+# The built-in JavaScript engine is far too slow unoptimised; keep it fast in debug builds.
+[profile.dev.package.rquickjs-sys]
+opt-level = 3

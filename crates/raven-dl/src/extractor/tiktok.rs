@@ -213,15 +213,6 @@ fn web_formats(item: &Value) -> Vec<Format> {
     // De-duplicate by URL.
     let mut seen = std::collections::HashSet::new();
     formats.retain(|f| !f.url.is_empty() && seen.insert(f.url.clone()));
-    // Format ids must be unique: number the repeats.
-    let mut counts: std::collections::HashMap<String, usize> = std::collections::HashMap::new();
-    for f in &mut formats {
-        let n = counts.entry(f.format_id.clone()).or_insert(0);
-        if *n > 0 {
-            f.format_id = format!("{}-{}", f.format_id, n);
-        }
-        *n += 1;
-    }
     if let Some(audio) = jstr(item, "/music/playUrl") {
         let ext = qs_first(&parse_qs(audio), "mime_type")
             .and_then(|m| crate::utils::mimetype2ext(&m.replace('_', "/")))

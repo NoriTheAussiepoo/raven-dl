@@ -1285,6 +1285,7 @@ dependencies = [
  "anyhow",
  "clap",
  "raven-dl",
+ "regex",
  "serde",
  "serde_json",
  "tokio",

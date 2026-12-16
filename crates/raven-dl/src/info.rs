@@ -275,12 +275,32 @@ impl MediaInfo {
         if self.is_live.is_none() {
             self.is_live = self.live_status.map(|s| s == LiveStatus::IsLive);
         }
+        // Like yt-dlp: formats sharing an id become `id-0`, `id-1`, ...
+        let mut counts: std::collections::HashMap<String, usize> = std::collections::HashMap::new();
+        for f in &self.formats {
+            *counts.entry(f.format_id.clone()).or_default() += 1;
+        }
+        let mut seen: std::collections::HashMap<String, usize> = std::collections::HashMap::new();
+        for f in &mut self.formats {
+            if counts.get(&f.format_id).is_some_and(|n| *n > 1) {
+                let i = seen.entry(f.format_id.clone()).or_default();
+                f.format_id = format!("{}-{i}", f.format_id);
+                *i += 1;
+            }
+        }
         for f in &mut self.formats {
             for (k, v) in &self.http_headers {
                 f.http_headers.entry(k.clone()).or_insert_with(|| v.clone());
             }
             if f.ext.is_empty() {
                 f.ext = crate::utils::ext_from_url(&f.url).unwrap_or_else(|| "mp4".into());
+            }
+            // A single-stream format's total bitrate is its video or audio bitrate.
+            if f.is_video_only() && f.vbr.is_none() {
+                f.vbr = f.tbr;
+            }
+            if f.is_audio_only() && f.abr.is_none() {
+                f.abr = f.tbr;
             }
         }
     }

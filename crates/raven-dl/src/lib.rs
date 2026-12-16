@@ -485,13 +485,6 @@ impl Raven {
                 }
             }
         }
-        if o.embed_metadata {
-            let tags = metadata_tags(info);
-            self.ctx.reporter.info(&format!("[Metadata] Adding metadata to \"{}\"", current.display()));
-            let tmp = with_suffix(&current, &format!(".temp.{}", ext_of(&current)));
-            ff.unwrap().add_metadata(&current, &tmp, &tags).await?;
-            tokio::fs::rename(&tmp, &current).await?;
-        }
         if let Some((ext, args)) = audio_target {
             let out = current.with_extension(&ext);
             if out == current {
@@ -510,6 +503,13 @@ impl Raven {
                 }
                 current = out;
             }
+        }
+        if o.embed_metadata {
+            let tags = metadata_tags(info);
+            self.ctx.reporter.info(&format!("[Metadata] Adding metadata to \"{}\"", current.display()));
+            let tmp = with_suffix(&current, &format!(".temp.{}", ext_of(&current)));
+            ff.unwrap().add_metadata(&current, &tmp, &tags).await?;
+            tokio::fs::rename(&tmp, &current).await?;
         }
         Ok(current)
     }

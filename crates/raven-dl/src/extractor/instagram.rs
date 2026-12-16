@@ -14,6 +14,8 @@ const ENCODING_CHARS: &str = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwx
 const WEB_APP_ID: &str = "936619743392459";
 const IOS_APP_ID: &str = "124024574287414";
 const POST_DOC_ID: &str = "27130156389949648";
+/// Raven has no TLS impersonation (yt-dlp uses curl_cffi for this).
+const CAN_IMPERSONATE: bool = false;
 
 /// Shortcode in a post/reel/tv URL.
 pub fn shortcode(url: &str) -> Option<String> {
@@ -119,12 +121,6 @@ impl Ig<'_> {
         if let Some(mpd) = jstr(media, "/video_dash_manifest") {
             formats.extend(crate::manifest::parse_mpd_formats(mpd, None, "dash"));
         }
-        let mut seen = std::collections::HashSet::new();
-        for f in &mut formats {
-            while !seen.insert(f.format_id.clone()) {
-                f.format_id.push('_');
-            }
-        }
         formats
     }
 
@@ -205,6 +201,44 @@ impl Ig<'_> {
         Ok(Extracted::Media(Box::new(info)))
     }
 
+    /// The logged-out GraphQL post query (needs browser impersonation to succeed).
+    async fn graphql(&self, url: &str, media_id: &str, csrf: Option<&str>) -> Result<Value> {
+        let lsd = self.lsd_token().await?;
+        self.ctx.to_screen(IE, Some(&self.id), "Downloading post data");
+        let mut headers = self.api_headers();
+        headers.extend([
+            ("X-FB-Friendly-Name".to_owned(), "PolarisLoggedOutDesktopWWWPostRootContentQuery".to_owned()),
+            ("X-FB-LSD".to_owned(), lsd.clone()),
+            ("X-Requested-With".to_owned(), "XMLHttpRequest".to_owned()),
+            ("Referer".to_owned(), url.to_owned()),
+        ]);
+        if let Some(c) = csrf {
+            headers.push(("X-CSRFToken".into(), c.to_owned()));
+        }
+        let form = vec![
+            ("lsd".to_owned(), lsd),
+            ("fb_api_caller_class".to_owned(), "RelayModern".to_owned()),
+            ("fb_api_req_friendly_name".to_owned(), "PolarisLoggedOutDesktopWWWPostRootContentQuery".to_owned()),
+            ("server_timestamps".to_owned(), "true".to_owned()),
+            ("variables".to_owned(), json!({"media_id": media_id}).to_string()),
+            ("doc_id".to_owned(), POST_DOC_ID.to_owned()),
+        ];
+        let resp = self
+            .ctx
+            .http
+            .json(&Request::post("https://www.instagram.com/api/graphql").headers(headers).form(form))
+            .await
+            .unwrap_or_else(|e| {
+                self.ctx.debug(&format!("[Instagram] GraphQL request failed: {e}"));
+                Value::Null
+            });
+        if resp.pointer("/data/xig_polaris_media").is_none() {
+            let snippet: String = resp.to_string().chars().take(300).collect();
+            self.ctx.debug(&format!("[Instagram] GraphQL returned no media: {snippet}"));
+        }
+        Ok(resp)
+    }
+
     async fn extract(&self, url: &str) -> Result<Extracted> {
         let pk = shortcode_to_pk(&self.id).ok_or_else(|| Error::Extractor(format!("invalid shortcode {}", self.id)))?;
         let media_id = pk.to_string();
@@ -226,7 +260,6 @@ impl Ig<'_> {
             self.ctx.http.remove_cookie(".instagram.com", "sessionid");
         }
 
-        let lsd = self.lsd_token().await?;
         self.ctx.to_screen(IE, Some(&self.id), "Checking post accessibility");
         let check = self
             .ctx
@@ -238,7 +271,10 @@ impl Ig<'_> {
                     .headers(self.api_headers()),
             )
             .await
-            .unwrap_or(Value::Null);
+            .unwrap_or_else(|e| {
+                self.ctx.debug(&format!("[Instagram] accessibility check request failed: {e}"));
+                Value::Null
+            });
         let csrf = self.ctx.http.cookie("https://www.instagram.com/", "csrftoken");
         let csrf = match csrf {
             None => {
@@ -252,31 +288,9 @@ impl Ig<'_> {
             }
         };
 
-        self.ctx.to_screen(IE, Some(&self.id), "Downloading post data");
-        let mut headers = self.api_headers();
-        headers.extend([
-            ("X-FB-Friendly-Name".to_owned(), "PolarisLoggedOutDesktopWWWPostRootContentQuery".to_owned()),
-            ("X-FB-LSD".to_owned(), lsd.clone()),
-            ("X-Requested-With".to_owned(), "XMLHttpRequest".to_owned()),
-            ("Referer".to_owned(), url.to_owned()),
-        ]);
-        if let Some(c) = &csrf {
-            headers.push(("X-CSRFToken".into(), c.clone()));
-        }
-        let form = vec![
-            ("lsd".to_owned(), lsd),
-            ("fb_api_caller_class".to_owned(), "RelayModern".to_owned()),
-            ("fb_api_req_friendly_name".to_owned(), "PolarisLoggedOutDesktopWWWPostRootContentQuery".to_owned()),
-            ("server_timestamps".to_owned(), "true".to_owned()),
-            ("variables".to_owned(), json!({"media_id": media_id}).to_string()),
-            ("doc_id".to_owned(), POST_DOC_ID.to_owned()),
-        ];
-        let resp = self
-            .ctx
-            .http
-            .json(&Request::post("https://www.instagram.com/api/graphql").headers(headers).form(form))
-            .await
-            .unwrap_or(Value::Null);
+        // Like yt-dlp, only ask the GraphQL API when the TLS fingerprint can be
+        // impersonated; otherwise it answers with an error page.
+        let resp = if CAN_IMPERSONATE { self.graphql(url, &media_id, csrf.as_deref()).await? } else { Value::Null };
         let mut media = resp.pointer("/data/xig_polaris_media").cloned();
         let mut product =
             media.as_ref().and_then(|m| m.get("if_not_gated_logged_out")).cloned().filter(Value::is_object);
