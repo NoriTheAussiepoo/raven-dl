@@ -1,0 +1,6 @@
+/target/
+/yt-dlp/
+/handoffs/
+*.part
+*.ytdl
+.env

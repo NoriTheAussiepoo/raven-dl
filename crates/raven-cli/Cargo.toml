@@ -1,0 +1,24 @@
+[package]
+name = "raven-dl-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description.workspace = true
+
+[[bin]]
+name = "raven"
+path = "src/main.rs"
+
+[features]
+default = ["quickjs"]
+quickjs = ["raven-dl/quickjs"]
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive", "env"] }
+indicatif = "0.18.6"
+raven-dl = { path = "../raven-dl", default-features = false }
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros"] }
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
