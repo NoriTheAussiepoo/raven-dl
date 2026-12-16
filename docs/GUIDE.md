@@ -155,10 +155,19 @@ for example `--js-runtime node:/opt/node/bin/node` or
 uses YouTube clients that need no JavaScript (fewer formats).
 
 deno and node run with network, file and npm access disabled, like in
-yt-dlp. The built-in QuickJS is much slower: the first time Raven meets a
-new YouTube player version it can take several minutes. The parsed player is
-then cached (in your cache folder, under `raven/youtube-jsc`), so later runs
-take seconds. `--no-cache-dir` turns the cache off.
+yt-dlp. The built-in QuickJS is much slower at the first step, parsing the
+player script: the first time Raven meets a new YouTube player version it can
+take around 15 minutes. The parsed player is then cached (in your cache
+folder, under `raven/youtube-jsc`) and reused by every runtime, so later runs
+take about a second. YouTube ships a new player every few days or weeks.
+`--no-cache-dir` turns the cache off.
+
+| Runtime | First run for a player version | Later runs |
+|---------|-------------------------------|------------|
+| deno    | ~1.3 s | ~0.5 s |
+| built-in QuickJS | ~950 s | ~0.8 s |
+
+(Measured on Windows 11 with deno 2.9.9; your times will differ.)
 
 ## yt-dlp mode (`--yt-dlp`)
 

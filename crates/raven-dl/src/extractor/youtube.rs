@@ -754,7 +754,7 @@ impl<'a> Yt<'a> {
             requests.push(ChallengeRequest { kind: ChallengeType::Sig, challenges });
         }
         let slow_note = if rt.kind == crate::jsc::RuntimeKind::BuiltinQuickJs && cached_pre.is_none() {
-            " (the first run for each player version is slow, often several minutes; install deno or node to speed it up)"
+            " (the first run for each player version can take 15 minutes or more; install deno or node to speed it up)"
         } else {
             ""
         };

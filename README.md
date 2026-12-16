@@ -31,8 +31,9 @@ See the **[guide](docs/GUIDE.md)** for everything else, including how
 - **YouTube** needs a JavaScript runtime to solve the player's challenges.
   Raven looks for **deno** (2.3 or newer), then **node** (22 or newer), and
   otherwise uses its **built-in QuickJS** engine. The built-in engine needs no
-  install, but the first run for each YouTube player version takes several
-  minutes; later runs reuse a cached copy and take seconds.
+  install, but the first run for each YouTube player version is very slow
+  (about 15 minutes on a desktop PC). After that Raven reuses a cached copy
+  of the parsed player and solving takes about a second.
 
 ## Install from source
 
