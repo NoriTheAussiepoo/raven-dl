@@ -44,6 +44,12 @@ cargo install --path crates/raven-cli   # installs both `raven` and `raven-dl`
 Rust 1.85 or newer. Build without the built-in JavaScript engine with
 `--no-default-features` (then deno or node is required for YouTube).
 
+## Development
+
+[just](https://github.com/casey/just) runs the common tasks; `just` lists them.
+`just check` does the format check, lint and offline tests, and
+`just test-live` tests against the real sites.
+
 ## Library
 
 ```rust
