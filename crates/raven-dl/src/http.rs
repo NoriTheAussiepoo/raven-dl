@@ -10,7 +10,8 @@ use reqwest_cookie_store::{CookieStore, CookieStoreMutex, RawCookie};
 use serde_json::Value;
 use url::Url;
 
-use crate::error::{Error, Result};
+use crate::context::{Reporter, Silent};
+use crate::error::{Error, Result, http_reason};
 
 /// The browser User-Agent Raven sends by default (yt-dlp picks a recent Chrome too).
 pub const DEFAULT_USER_AGENT: &str =
@@ -113,6 +114,7 @@ pub struct HttpClient {
     client: reqwest::Client,
     jar: Arc<CookieStoreMutex>,
     opts: Arc<HttpOptions>,
+    reporter: Arc<dyn Reporter>,
 }
 
 impl HttpClient {
@@ -155,7 +157,18 @@ impl HttpClient {
         if opts.no_check_certificate {
             builder = builder.danger_accept_invalid_certs(true);
         }
-        Ok(Self { client: builder.build()?, jar, opts: Arc::new(opts) })
+        Ok(Self { client: builder.build()?, jar, opts: Arc::new(opts), reporter: Arc::new(Silent) })
+    }
+
+    /// Tell `reporter` whenever a request is retried.
+    pub fn with_reporter(mut self, reporter: Arc<dyn Reporter>) -> Self {
+        self.reporter = reporter;
+        self
+    }
+
+    /// Warn that something failed and is about to be tried again.
+    pub(crate) fn report_retry(&self, what: &str, reason: &str, attempt: u32, max: u32) {
+        self.reporter.warning(&format!("{what}: {reason}. Retrying ({attempt}/{max})..."));
     }
 
     pub fn options(&self) -> &HttpOptions {
@@ -197,15 +210,20 @@ impl HttpClient {
     /// Send a request, retrying transient failures. Returns the response even for
     /// error status codes; use [`HttpClient::send`] to treat those as errors.
     pub async fn send_raw(&self, req: &Request) -> Result<Response> {
+        let host = Url::parse(&req.url).ok().and_then(|u| u.host_str().map(str::to_owned)).unwrap_or_default();
+        let what = format!("Request to {host} failed");
         let mut attempt = 0;
         loop {
             match self.build(req)?.send().await {
                 Ok(resp) if resp.status().is_server_error() && attempt < self.opts.retries.min(3) => {
                     tracing::debug!("HTTP {} for {}, retrying", resp.status(), req.url);
+                    let max = self.opts.retries.min(3);
+                    self.report_retry(&what, &format!("HTTP Error {}", resp.status()), attempt + 1, max);
                 }
                 Ok(resp) => return Ok(resp),
                 Err(e) if attempt < self.opts.retries && (e.is_timeout() || e.is_connect() || e.is_request()) => {
                     tracing::debug!("request error for {}: {e}; retrying", req.url);
+                    self.report_retry(&what, &http_reason(&e), attempt + 1, self.opts.retries);
                 }
                 Err(e) => return Err(e.into()),
             }

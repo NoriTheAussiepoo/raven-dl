@@ -71,7 +71,7 @@ pub struct Context {
 
 impl Context {
     pub fn new(opts: Arc<Options>, reporter: Arc<dyn Reporter>) -> Result<Self> {
-        let http = HttpClient::new(opts.http.clone())?;
+        let http = HttpClient::new(opts.http.clone())?.with_reporter(reporter.clone());
         Ok(Self { cache: Cache::new(&opts), http, opts, reporter, js_runtime: OnceCell::new() })
     }
 

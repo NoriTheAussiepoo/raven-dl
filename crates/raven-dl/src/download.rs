@@ -277,6 +277,7 @@ async fn http_download(
             Err(e) if e.is_transient() && retries_left > 0 => {
                 retries_left -= 1;
                 tracing::debug!("download error: {e}; retrying ({retries_left} left)");
+                http.report_retry("Download interrupted", &e.short_reason(), opts.retries - retries_left, opts.retries);
                 tokio::time::sleep(Duration::from_secs(1)).await;
             }
             Err(e) => {
@@ -301,4 +302,77 @@ async fn http_download(
         tokio::fs::rename(&tmp, dest).await?;
     }
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use std::io::{Read, Write};
+    use std::net::TcpListener;
+    use std::sync::{Arc, Mutex};
+
+    use super::*;
+    use crate::context::Reporter;
+    use crate::http::HttpOptions;
+
+    #[derive(Default)]
+    struct Warnings(Mutex<Vec<String>>);
+    impl Reporter for Warnings {
+        fn warning(&self, msg: &str) {
+            self.0.lock().unwrap().push(msg.to_owned());
+        }
+    }
+
+    /// The server hangs up halfway through; the download resumes and says so.
+    #[tokio::test]
+    async fn interrupted_download_resumes_with_a_warning() {
+        let body: Vec<u8> = (0..1000u32).map(|i| i as u8).collect();
+        let listener = TcpListener::bind("127.0.0.1:0").unwrap();
+        let url = format!("http://{}/v.mp4?token=secret", listener.local_addr().unwrap());
+        let served = body.clone();
+        let server = std::thread::spawn(move || {
+            let mut requests = Vec::new();
+            for i in 0..2 {
+                let (mut s, _) = listener.accept().unwrap();
+                let mut req = Vec::new();
+                let mut buf = [0u8; 1024];
+                while !req.windows(4).any(|w| w == b"\r\n\r\n") {
+                    let n = s.read(&mut buf).unwrap();
+                    assert!(n > 0, "client closed early");
+                    req.extend_from_slice(&buf[..n]);
+                }
+                requests.push(String::from_utf8_lossy(&req).to_lowercase());
+                if i == 0 {
+                    s.write_all(b"HTTP/1.1 200 OK\r\nContent-Length: 1000\r\n\r\n").unwrap();
+                    s.write_all(&served[..400]).unwrap();
+                } else {
+                    s.write_all(
+                        b"HTTP/1.1 206 Partial Content\r\nContent-Length: 600\r\n\
+                          Content-Range: bytes 400-999/1000\r\nConnection: close\r\n\r\n",
+                    )
+                    .unwrap();
+                    s.write_all(&served[400..]).unwrap();
+                }
+            }
+            requests
+        });
+
+        let dir = std::env::temp_dir().join(format!("raven-retry-{}", std::process::id()));
+        let dest = dir.join("v.mp4");
+        let warnings = Arc::new(Warnings::default());
+        let opts = HttpOptions { proxy: Some(String::new()), ..Default::default() };
+        let http = HttpClient::new(opts).unwrap().with_reporter(warnings.clone());
+        let fmt = Format { url, ..Default::default() };
+        let result = download(&http, None, &fmt, &dest, None, &DownloadOptions::default(), &|_| {}).await;
+        let got = std::fs::read(&dest);
+        std::fs::remove_dir_all(&dir).ok();
+
+        result.unwrap();
+        assert_eq!(got.unwrap(), body);
+        assert!(server.join().unwrap()[1].contains("range: bytes=400-"));
+        let w = warnings.0.lock().unwrap();
+        assert_eq!(w.len(), 1, "{w:?}");
+        assert!(w[0].starts_with("Download interrupted: ") && w[0].ends_with("Retrying (1/10)..."), "{w:?}");
+        assert!(!w[0].contains("secret"), "{w:?}");
+        println!("{}", w[0]);
+    }
 }
